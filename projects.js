@@ -53,9 +53,9 @@ const PROJECTS = [
     tools: ["n8n", "Gemini", "Telegram"],
     youtube: "",
     images: [
-      "images/listing-studio-1.png",
-      "images/listing-studio-2.png",
-      "images/listing-studio-3.png",
+      "images/listing-studio-1.png.png",
+      "images/listing-studio-2.png.png",
+      "images/listing-studio-3.png.png",
       "images/listing-studio-4.png"
     ]
   }
