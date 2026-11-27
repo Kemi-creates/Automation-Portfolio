@@ -8,7 +8,7 @@ const SITE = {
   tagline: "I turn manual business processes into automations that run on their own, saving businesses time and money.",
   location: "Lagos, Nigeria",
   email: "ukemelinus39@gmail.com", // <- replace with your email (keep the quotes)
-  photo: "images/me.jpg", // upload your photo to an "images" folder with this exact name
+  photo: "images/me.jpg.jpeg", // upload your photo to an "images" folder with this exact name
 
   about: [
     "I'm Ukeme, an AI automation builder based in Lagos, Nigeria. I design workflows that take repetitive work off a team's plate and keep running without supervision.",
