@@ -45,4 +45,18 @@ const PROJECTS = [
     youtube: "https://youtu.be/6l3uWf09b1I?si=0OC5S182dN0qRMeE",
     images: []
   }
+ {
+    title: "Listing Content Studio for Estate Agents",
+    summary: "One short form turns a property's details into an Instagram caption, a WhatsApp message and a full listing description.",
+    problem: "Every new listing means rewriting the same few details three different ways, which can easily eat into entire evening when you have to write different content listing for each property that is different.",
+    result: "Demo built on sample data: the agent fills in one form and within seconds all three drafts land in Telegram, ready to review and post. The writing is instructed to use only the details entered, and the tone (friendly, luxury and so on) can be switched per listing.",
+    tools: ["n8n", "Gemini", "Telegram"],
+    youtube: "",
+    images: [
+      "images/listing-studio-1.png",
+      "images/listing-studio-2.png",
+      "images/listing-studio-3.png",
+      "images/listing-studio-4.png"
+    ]
+  }
 ];
