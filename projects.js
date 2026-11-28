@@ -55,8 +55,7 @@ const PROJECTS = [
     images: [
       "images/listing-studio-1.png.png",
       "images/listing-studio-2.png.png",
-      "images/listing-studio-3.png.png",
-      "images/listing-studio-4.png"
+      "images/listing-studio-3.png.png"
     ]
   }
 ];
