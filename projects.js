@@ -44,7 +44,7 @@ const PROJECTS = [
     tools: ["n8n", "AI", "Telegram", "Gmail", "Google Sheets"],
     youtube: "https://youtu.be/6l3uWf09b1I?si=0OC5S182dN0qRMeE",
     images: []
-  }
+  },
  {
     title: "Listing Content Studio for Estate Agents",
     summary: "One short form turns a property's details into an Instagram caption, a WhatsApp message and a full listing description.",
