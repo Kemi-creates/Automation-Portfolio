@@ -4,7 +4,7 @@
 
 const SITE = {
   name: "Ukeme Linus",
-  role: "AI Automation Builder",
+  role: "AI Automation Specialist",
   tagline: "I turn manual business processes into automations that run on their own, saving businesses time and money.",
   location: "Lagos, Nigeria",
   email: "ukemelinus39@gmail.com", // <- replace with your email (keep the quotes)
